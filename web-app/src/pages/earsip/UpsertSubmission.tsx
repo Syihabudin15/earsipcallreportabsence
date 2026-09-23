@@ -509,6 +509,8 @@ export default function UpsertSubmission({ record }: { record?: ISubmission }) {
                 }}
                 options={[
                   { label: "PENDING", value: "PENDING" },
+                  { label: "HAPUSBUKU", value: "HAPUSBUKU" },
+                  { label: "MENINGGAL", value: "MENINGGAL" },
                   ...(data.Product.ProductType?.name
                     .toLocaleLowerCase()
                     .includes("kredit")

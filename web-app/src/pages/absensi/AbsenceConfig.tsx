@@ -181,7 +181,7 @@ export default function AbsenceConfig() {
             label="Toleransi Jam Masuk (Menit)"
             disabled={!hasAccess("/app/absensi/config", "update")}
             value={data.shift_tolerance}
-            onchage={(e: number) => setData({ ...data, meter_tolerance: e })}
+            onchage={(e: number) => setData({ ...data, shift_tolerance: e })}
           />
           <InputUtil
             type="number"

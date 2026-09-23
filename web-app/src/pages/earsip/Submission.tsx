@@ -723,6 +723,7 @@ export default function DataSubmission() {
                 { label: "BREAK", value: "BREAK" },
                 { label: "PASIF", value: "PASIF" },
                 { label: "HAPUSBUKU", value: "HAPUSBUKU" },
+                { label: "MENINGGAL", value: "MENINGGAL" },
               ]}
               onChange={(val) =>
                 setPageprops((prev) => ({
