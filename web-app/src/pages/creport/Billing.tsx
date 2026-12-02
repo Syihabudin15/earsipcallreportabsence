@@ -174,7 +174,7 @@ export default function DataBilling() {
       render(_value, record) {
         return (
           <div>
-            <div>{record.Submission?.Debitur.fullname}</div>
+            <div>{record.Submission?.Debitur.fullname || record.name}</div>
             <div className="text-xs opacity-80">
               {record.Submission?.Debitur?.cif}
             </div>
